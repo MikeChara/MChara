@@ -92,10 +92,10 @@ export const recipes: Recipe[] = [
       },
     ],
     ingredients: [
-      { name: "All-purpose flour", amount: 440, unit: "g" },
-      { name: "00 pizza flour", amount: 200, unit: "g" },
-      { name: "Cold water", amount: 400, unit: "g" },
-      { name: "Active dry yeast", amount: 2.5, unit: "g" },
+      { name: "All-purpose flour", amount: 400, unit: "g" },
+      { name: "00 pizza flour", amount: 150, unit: "g" },
+      { name: "Cold water", amount: 340, unit: "g" },
+      { name: "Active dry yeast", amount: 2, unit: "g" },
       { name: "Salt", amount: 15, unit: "g" },
       { name: "Sugar or honey", amount: 12, unit: "g" },
       {
